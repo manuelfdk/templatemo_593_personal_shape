@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuel Frederika - Lead Developer</title>
+    <link href="urban-tech-style.css" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">Manuel Frederika</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <div class="hamburger"></div>
+                <div class="hamburger"></div>
+                <div class="hamburger"></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">Data Analyst</div>
+            <h1>I am Manuel Frederika , a Data Science at Institut Teknologi Sumatera</h1>
+            <p class="subtitle">I engineer high-performance web applications with precision, scalability, and a focus on clean, efficient code.</p>
+            <a href="#portfolio" class="cta-button">View Projects</a>
+        </div>
+        <div class="scroll-indicator" onclick="document.getElementById('about').scrollIntoView()"></div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title fade-in">About Me</h2>
+            <div class="about-content">
+                <div class="about-image slide-in-left" style="background-image: url('images/foto manuel.jpeg');"></div>
+                <div class="about-text slide-in-right">
+                    <h3>Precision-driven development. Problem-solving at scale.</h3>
+                    <p>Hi! I’m Manuel Frederika, a 19-year-old student from the class of 2024 with a strong passion for Data Engineering. I’m deeply interested in how data can be collected, transformed, and utilized to generate meaningful insights that drive smarter decisions.</p>
+                    <p>I’m constantly learning and improving my skills in programming, data processing, and modern data architecture. I believe that combining logic, technology, and creativity is the key to becoming a skilled and reliable Data Engineer.</p>
+                    <p>Beyond academics, I love exploring the world of technology — especially topics like big data, cloud computing, and data pipeline automation. Through this website, I aim to share my learning journey and showcase projects I’ve built around data.</p>
+                    <div class="skills">
+                        <span class="skill-tag">Backend Systems</span>
+                        <span class="skill-tag">API Design</span>
+                        <span class="skill-tag">DevOps & CI/CD</span>
+                        <span class="skill-tag">Database Mgmt</span>
+                        <span class="skill-tag">Go</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Kubernetes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title fade-in">Project Showcase</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image" style="background-image: url('images/cvku.jpeg');"></div>
+                    <a href="https://drive.google.com/file/d/1AAaHAwQLY0EIDTMDuoSyWSoj7FQXN6TJ/view">
+                    <div class="portfolio-content">
+                        <h4>CV-KU</h4>
+                        <p>CV Mengenai deskripsi diri Manuel Frederika, berupa pengalaman</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">Go</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Kubernetes</span>
+                            <span class="tech-tag">gRPC</span>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" style="background-image: url('images/project-dashboard.jpg');"></div>
+                    <div class="portfolio-content">
+                        <h4>Visualistics Competition(VSC) Gammafest</h4>
+                        <p>Mengikuti Visualistics Competition(VSC) dengan project bertema </p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">D3.js</span>
+                            <span class="tech-tag">WebSocket</span>
+                            <span class="tech-tag">Redis</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" style="background-image: url('images/project-cloud.jpg');"></div>
+                    <div class="portfolio-content">
+                        <h4>Cloud-Native App Platform</h4>
+                        <p>Infrastructure-as-Code setup using Terraform to deploy a scalable, serverless application platform on AWS for a fast-growing startup.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">Terraform</span>
+                            <span class="tech-tag">CI/CD</span>
+                            <span class="tech-tag">Serverless</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" style="background-image: url('images/project-iot.jpg');"></div>
+                    <div class="portfolio-content">
+                        <h4>IoT Data-Processing Pipeline</h4>
+                        <p>Built a robust data pipeline using Kafka and Python to ingest and process millions of daily events from IoT devices.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">Kafka</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Grafana</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" style="background-image: url('images/project-cms.jpg');"></div>
+                    <div class="portfolio-content">
+                        <h4>Headless CMS Implementation</h4>
+                        <p>Decoupled frontend marketing site using Next.js and GraphQL, pulling content from Strapi for maximum performance and flexibility.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">GraphQL</span>
+                            <span class="tech-tag">Strapi</span>
+                            <span class="tech-tag">Vercel</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" style="background-image: url('images/project-cli.jpg');"></div>
+                    <div class="portfolio-content">
+                        <h4>Open-Source CLI Tool</h4>
+                        <p>A high-performance command-line tool written in Rust for managing project boilerplates and automating build tasks.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">Rust</span>
+                            <span class="tech-tag">Clap.rs</span>
+                            <span class="tech-tag">Homebrew</span>
+                            <span class="tech-tag">GitHub Actions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="section-title fade-in">Get In Touch</h2>
+                <p class="fade-in">Have a complex project or a challenging problem? I'm available for consultations and contract work. Let's build something significant.</p>
+                <form class="contact-form fade-in">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>&copy; 2025 Alex Stone. All rights reserved.</p>
+                </div>
+                <div class="footer-right">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Use</a>
+                    <a href="#sitemap">Sitemap</a>
+                    <a href="https://templatemo.com" target="_blank" rel="noopener nofollow">Base: TemplateMo</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="urban-tech-scripts.js"></script>
+
+</body>
+</html>
